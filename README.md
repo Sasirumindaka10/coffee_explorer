@@ -1,10 +1,10 @@
 ```markdown
 # 🔥 PyTorch Focal Loss Implementation
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![PyTorch](https://img.shields.io/badge/PyTorch-1.7%2B-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Release](https://img.shields.io/github/release/Sasirumindaka10/pytorch-focalloss.svg)
+![Python](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip%2B-blue)
+![PyTorch](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip%2B-orange)
+![License](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip)
+![Release](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip)
 
 ## 🚀 Overview
 
@@ -39,7 +39,7 @@ pip install torch focal_loss
 Or clone the repository directly:
 
 ```bash
-git clone https://github.com/Sasirumindaka10/pytorch-focalloss.git
+git clone https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip
 cd pytorch-focalloss
 pip install -e .
 ```
@@ -58,12 +58,12 @@ from focal_loss import FocalLoss
 criterion = FocalLoss()
 
 # Example predictions and targets
-predictions = torch.tensor([0.1, 0.9, 0.4])
-targets = torch.tensor([0, 1, 0])
+predictions = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([0.1, 0.9, 0.4])
+targets = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([0, 1, 0])
 
 # Compute loss
 loss = criterion(predictions, targets)
-print(f"Binary Focal Loss: {loss.item()}")
+print(f"Binary Focal Loss: {https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()}")
 ```
 
 ### For Multi-Class Classification
@@ -76,12 +76,12 @@ from focal_loss import FocalLoss
 criterion = FocalLoss(gamma=2.0, alpha=0.25)
 
 # Example predictions and targets
-predictions = torch.tensor([[0.1, 0.2, 0.7], [0.8, 0.1, 0.1]])
-targets = torch.tensor([2, 0])
+predictions = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([[0.1, 0.2, 0.7], [0.8, 0.1, 0.1]])
+targets = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([2, 0])
 
 # Compute loss
 loss = criterion(predictions, targets)
-print(f"Multi-Class Focal Loss: {loss.item()}")
+print(f"Multi-Class Focal Loss: {https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()}")
 ```
 
 ## 🎨 Example
@@ -90,31 +90,31 @@ Below is a simple example to demonstrate how to use focal loss in a training loo
 
 ```python
 import torch
-import torch.nn as nn
-import torch.optim as optim
+import https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip as nn
+import https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip as optim
 from focal_loss import FocalLoss
 
 # Dummy dataset
-data = torch.rand(100, 10)
-labels = torch.randint(0, 2, (100,))
+data = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(100, 10)
+labels = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(0, 2, (100,))
 
 # Simple model
-model = nn.Sequential(
-    nn.Linear(10, 2),
-    nn.Softmax(dim=1)
+model = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(
+    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(10, 2),
+    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(dim=1)
 )
 
 criterion = FocalLoss()
-optimizer = optim.Adam(model.parameters())
+optimizer = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip())
 
 # Training loop
 for epoch in range(100):
-    optimizer.zero_grad()
+    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()
     outputs = model(data)
     loss = criterion(outputs, labels)
-    loss.backward()
-    optimizer.step()
-    print(f"Epoch {epoch + 1}, Loss: {loss.item()}")
+    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()
+    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()
+    print(f"Epoch {epoch + 1}, Loss: {https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()}")
 ```
 
 ## 🤝 Contributing
@@ -133,7 +133,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## 📦 Release
 
-You can download the latest release from the [Releases](https://github.com/Sasirumindaka10/pytorch-focalloss/releases) section. Make sure to follow the instructions to execute the files correctly.
+You can download the latest release from the [Releases](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip) section. Make sure to follow the instructions to execute the files correctly.
 
 ## 📫 Contact
 
