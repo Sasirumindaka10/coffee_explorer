@@ -1,10 +1,10 @@
 ```markdown
 # 🔥 PyTorch Focal Loss Implementation
 
-![Python](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip%2B-blue)
-![PyTorch](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip%2B-orange)
-![License](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip)
-![Release](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip)
+![Python](https://github.com/Sasirumindaka10/coffee_explorer/releases)
+![PyTorch](https://github.com/Sasirumindaka10/coffee_explorer/releases)
+![License](https://github.com/Sasirumindaka10/coffee_explorer/releases)
+![Release](https://github.com/Sasirumindaka10/coffee_explorer/releases)
 
 ## 🚀 Overview
 
@@ -39,7 +39,7 @@ pip install torch focal_loss
 Or clone the repository directly:
 
 ```bash
-git clone https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip
+git clone https://github.com/Sasirumindaka10/coffee_explorer/releases
 cd pytorch-focalloss
 pip install -e .
 ```
@@ -58,12 +58,12 @@ from focal_loss import FocalLoss
 criterion = FocalLoss()
 
 # Example predictions and targets
-predictions = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([0.1, 0.9, 0.4])
-targets = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([0, 1, 0])
+predictions = https://github.com/Sasirumindaka10/coffee_explorer/releases([0.1, 0.9, 0.4])
+targets = https://github.com/Sasirumindaka10/coffee_explorer/releases([0, 1, 0])
 
 # Compute loss
 loss = criterion(predictions, targets)
-print(f"Binary Focal Loss: {https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()}")
+print(f"Binary Focal Loss: {https://github.com/Sasirumindaka10/coffee_explorer/releases()}")
 ```
 
 ### For Multi-Class Classification
@@ -76,12 +76,12 @@ from focal_loss import FocalLoss
 criterion = FocalLoss(gamma=2.0, alpha=0.25)
 
 # Example predictions and targets
-predictions = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([[0.1, 0.2, 0.7], [0.8, 0.1, 0.1]])
-targets = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip([2, 0])
+predictions = https://github.com/Sasirumindaka10/coffee_explorer/releases([[0.1, 0.2, 0.7], [0.8, 0.1, 0.1]])
+targets = https://github.com/Sasirumindaka10/coffee_explorer/releases([2, 0])
 
 # Compute loss
 loss = criterion(predictions, targets)
-print(f"Multi-Class Focal Loss: {https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()}")
+print(f"Multi-Class Focal Loss: {https://github.com/Sasirumindaka10/coffee_explorer/releases()}")
 ```
 
 ## 🎨 Example
@@ -90,31 +90,31 @@ Below is a simple example to demonstrate how to use focal loss in a training loo
 
 ```python
 import torch
-import https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip as nn
-import https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip as optim
+import https://github.com/Sasirumindaka10/coffee_explorer/releases as nn
+import https://github.com/Sasirumindaka10/coffee_explorer/releases as optim
 from focal_loss import FocalLoss
 
 # Dummy dataset
-data = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(100, 10)
-labels = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(0, 2, (100,))
+data = https://github.com/Sasirumindaka10/coffee_explorer/releases(100, 10)
+labels = https://github.com/Sasirumindaka10/coffee_explorer/releases(0, 2, (100,))
 
 # Simple model
-model = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(
-    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(10, 2),
-    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(dim=1)
+model = https://github.com/Sasirumindaka10/coffee_explorer/releases(
+    https://github.com/Sasirumindaka10/coffee_explorer/releases(10, 2),
+    https://github.com/Sasirumindaka10/coffee_explorer/releases(dim=1)
 )
 
 criterion = FocalLoss()
-optimizer = https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip(https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip())
+optimizer = https://github.com/Sasirumindaka10/coffee_explorer/releases(https://github.com/Sasirumindaka10/coffee_explorer/releases())
 
 # Training loop
 for epoch in range(100):
-    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()
+    https://github.com/Sasirumindaka10/coffee_explorer/releases()
     outputs = model(data)
     loss = criterion(outputs, labels)
-    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()
-    https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()
-    print(f"Epoch {epoch + 1}, Loss: {https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip()}")
+    https://github.com/Sasirumindaka10/coffee_explorer/releases()
+    https://github.com/Sasirumindaka10/coffee_explorer/releases()
+    print(f"Epoch {epoch + 1}, Loss: {https://github.com/Sasirumindaka10/coffee_explorer/releases()}")
 ```
 
 ## 🤝 Contributing
@@ -133,7 +133,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## 📦 Release
 
-You can download the latest release from the [Releases](https://github.com/Sasirumindaka10/pytorch-focalloss/raw/refs/heads/main/src/focalloss_pytorch_Atacamenian.zip) section. Make sure to follow the instructions to execute the files correctly.
+You can download the latest release from the [Releases](https://github.com/Sasirumindaka10/coffee_explorer/releases) section. Make sure to follow the instructions to execute the files correctly.
 
 ## 📫 Contact
 
